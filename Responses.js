@@ -80,15 +80,6 @@ function processInput(text)
         }
 
         if (gameState.mode == "Name to Number") {
-            if text>118{
-                const digits = [...text];
-                for(let i=2; i<10; i++){
-                    if (digits.filter(item => item == i).length > 1){
-                        digits.splice(digits.indexOf(i.toString()), 1);
-                    }
-                }
-                text = digits.join('');
-            }
             correct = text == gameState.currentQuestion.number
             gameState.rightAnswer = gameState.currentQuestion.number
         }
